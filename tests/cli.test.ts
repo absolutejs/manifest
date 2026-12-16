@@ -57,3 +57,60 @@ describe("verify-tree", () => {
     expect(stderr).toContain(unreadableRoot);
   });
 });
+
+describe("coverage", () => {
+  test("checks package identity and renders agent discovery without importing code", async () => {
+    const run = (...args: string[]) =>
+      Bun.spawnSync([
+        process.execPath,
+        join(process.cwd(), "src/cli.ts"),
+        "coverage",
+        fixtureRoot,
+        ...args,
+      ]);
+    await mkdir(fixtureRoot, { recursive: true });
+    const name = "@absolutejs/example";
+    const metadata = join(fixtureRoot, "package.json");
+    await writeFile(
+      metadata,
+      JSON.stringify({ absolutejs: { doctorContract: 1 }, name }),
+    );
+    expect(run().exitCode).toBe(1);
+    expect(run().stdout.toString()).toContain("missing");
+    await writeFile(
+      metadata,
+      JSON.stringify({
+        absolutejs: { manifestContract: 2 },
+        exports: {
+          "./manifest": "./never.js",
+          "./manifest.json": "./manifest.json",
+        },
+        name,
+      }),
+    );
+    await writeFile(
+      join(fixtureRoot, "never.js"),
+      "throw Error('Must not execute');",
+    );
+    expect(run().stdout.toString()).toContain("unavailable");
+    const write = async (identity: string) =>
+      writeFile(
+        join(fixtureRoot, "manifest.json"),
+        JSON.stringify({
+          contract: 2,
+          identity: {
+            category: "test",
+            name: identity,
+            tagline: "Discover this package",
+          },
+          settings: { type: "object" },
+          wiring: [],
+        }),
+      );
+    await write("@absolutejs/other");
+    expect(run().stdout.toString()).toContain("invalid");
+    await write(name);
+    expect(run().exitCode).toBe(0);
+    expect(run("--agents").stdout.toString()).toContain(name);
+  });
+});

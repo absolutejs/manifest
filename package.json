@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/manifest",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "The AbsoluteJS package manifest contract. Every @absolutejs/* package exports a typed manifest (settings schema, env requirements, adapter slots, wiring recipes, AI tools) from its ./manifest subpath; this package is the contract those manifests are written against, plus bridges that turn any manifest into an AI tool map or a remote MCP tool registry.",
   "repository": {
     "type": "git",
@@ -21,7 +21,13 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "default": "./dist/index.js"
-    }
+    },
+    "./manifest": {
+      "types": "./manifest.d.mts",
+      "import": "./manifest.mjs",
+      "default": "./manifest.mjs"
+    },
+    "./manifest.json": "./manifest.json"
   },
   "bin": {
     "absolute-manifest": "dist/cli.js"
@@ -35,7 +41,10 @@
     "LICENSE",
     "README.md",
     "changelog.json",
-    "dist"
+    "dist",
+    "manifest.json",
+    "manifest.mjs",
+    "manifest.d.mts"
   ],
   "scripts": {
     "build": "rm -rf dist && bun build src/index.ts src/cli.ts --outdir dist --root src --sourcemap --target=bun --external typebox --external 'typebox/*' && tsc --project tsconfig.build.json",
@@ -77,5 +86,8 @@
     "typebox": "1.3.16",
     "typescript": "^5.9.0",
     "typescript-eslint": "^8.63.0"
+  },
+  "absolutejs": {
+    "manifestContract": 2
   }
 }

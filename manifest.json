@@ -1,0 +1,33 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/manifest",
+    "category": "tooling",
+    "tagline": "Discover package capabilities and validate agent tool contracts",
+    "description": "Define and validate package metadata for human and agent catalogs. Bridge authorized tools to AI and MCP hosts.",
+    "docsUrl": "https://github.com/absolutejs/manifest"
+  },
+  "discovery": {
+    "intents": [
+      "discover package capabilities and validate agent tool contracts"
+    ],
+    "keywords": ["tooling", "manifest"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Run the absolute-manifest command from the project directory."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": [],
+  "requires": {
+    "peers": [
+      {
+        "name": "typebox",
+        "range": ">=1.3.0 <2"
+      }
+    ]
+  }
+}

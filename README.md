@@ -244,3 +244,18 @@ adapter packages declare `implements` entries with the same contract id.
 Consumers resolve them by scanning installed manifests, so publishing a new
 vendor adapter lights up every consumer without a core release. Reserved ids
 and the frozen wiring placeholder grammar live in [CONTRACTS.md](./CONTRACTS.md).
+
+## Check discovery coverage
+
+Run `absolute-manifest coverage . ../doctor ../compute` on built package
+directories or extracted npm archives. Pass each workspace package directory
+explicitly. The command reads the exported JSON without importing package code.
+It reports identity, contract, Doctor provider declaration and coverage state
+for each non-private `@absolutejs/*` package. A provider alone does not satisfy
+the manifest requirement. A nonzero exit means coverage is incomplete or no
+eligible package was supplied.
+
+Use `absolute-manifest coverage --agents . ../doctor` to render the verified
+metadata as an agent catalog. Catalog entries do not grant tool permissions.
+The check verifies module file presence, JSON schema and identity. Test the
+module import and its exports separately in a trusted consumer.

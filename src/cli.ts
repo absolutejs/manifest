@@ -11,6 +11,7 @@
  *                                      relationships in package.json.
  *   absolute-manifest verify-tree      Recursively validate package peers.
  */
+import { coverage } from "./coverage";
 import { existsSync } from "node:fs";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
@@ -278,12 +279,13 @@ const run = async () => {
   const [, , command, ...rest] = process.argv;
   const [directory] = rest;
   if (command === "emit") await emit(rest[0]);
+  else if (command === "coverage") await coverage(rest);
   else if (command === "scaffold") await scaffold();
   else if (command === "verify-package") await verifyPackage(directory);
   else if (command === "verify-tree") await verifyTree(directory);
   else
     throw new CliError(
-      `unknown command "${command ?? ""}" — use: emit [entry] | scaffold | verify-package [directory] | verify-tree [directory]`,
+      `unknown command "${command ?? ""}" — use: emit [entry] | scaffold | coverage [--agents] [directories...] | verify-package [directory] | verify-tree [directory]`,
     );
 };
 
