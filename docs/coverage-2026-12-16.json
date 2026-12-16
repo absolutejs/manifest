@@ -1,0 +1,2102 @@
+{
+  "packages": [
+    {
+      "contract": 2,
+      "name": "@absolutejs/a2a",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.0",
+      "integrity": "sha512-d2IOb8vw7iiOM6W+rrn8RsIvd46DvM++ccYC9CGhpOf2k2PwAg85lvyxlEQuy6ciWzfQc8uZnk3pEswHBD05tw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/absolute",
+      "provider": null,
+      "state": "ready",
+      "version": "0.20.0-beta.520",
+      "integrity": "sha512-40YTYYDmqxuPf5cD0Moug077UpcB+QyevdWXHI25vpA54AZOf9sTT3x4jV3WDLRSQ2elaTYsy4P7Y6qvVZ0jsA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/admin",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-60ovlhnVYsLU0fyp3GcYBk6oqNax/7pB/gzAv7bmMR8TDnAH+R5eH/b3zagH8KoCHaOgqBG+6kXN2X+4GuhKkQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agency",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.0",
+      "integrity": "sha512-NaIYBgw8+2C4X7/UDzJVhUo7VwGo1gLsCmGmSGtu75vqO3F7c+cIe0jsi5khElnpnkt5lJbhzjfVYYZ54dPXrw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent",
+      "provider": null,
+      "state": "ready",
+      "version": "0.38.2",
+      "integrity": "sha512-RM/nibNjBNfmmDph/scDmnyc6GwN+wzWjZkjE3NMF2iHp3B3SK+qAzsnMucSoMZXh9P9Za4LH81jo9JyJYTszA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-conformance",
+      "provider": null,
+      "state": "ready",
+      "version": "0.15.3",
+      "integrity": "sha512-YE1/4E87P626EEFiHw+QTeSfeXCEFuy+hmct1cwMNcWaEwjQez/Ng10xcgjC/wgNsEE0OyQ33xQlzKs3HBg7pg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-control",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.0",
+      "integrity": "sha512-bp0RE3jCdrZnnVe0FrNPkp31iEuUQo6JRTDaxCthuGqizXy91vLEmmQjucoLIVGLJnmFPIqwjYC1JuBR9jsgJQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-discovery",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.6",
+      "integrity": "sha512-DzkTrGOsGMw3klBjL7C+ZeNAy7gTNwgDu6Z3TEVKRPcYwudKrql2xg9saG8JItHXz2uhBXIesC3z1e4wnFY8jQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.0",
+      "integrity": "sha512-BW52EqddlJodUVqQKKMs6UVEMpUAthLB5LDdw36UQ3+vCpM7jYtIZDqeyGbIX5NZW2jmrpNBhxwDEXsM/W0Irg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-a2a",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-iJHO/qFbRkv68oher6ToWSwalyXY3PF+3rlJ7r72c6+72B7iWW44kAF9MQNen8oJXYDabwx8JrRoJh4ucubavw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-broker",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-BUmQc44cXf4laYJQr+6h80jbPoT4g6NiAodorKJyaDVXv/mrLWjvejOmw5UcJaykVtbiATXDeK8RDG30qVbHyw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-browser",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-VyIKxCLDQo1iB7U0XisPbcsLEAYkf7Lmd9pibJnD4s2bCUwl+aFpAQ1WYsiEUBwp/blQK/IXpUOX+BZbfzREqg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-destinations",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-On9geDPhRp0CwZgAOaxi5kQLUPeDywKg7sh5bzPg0akikwNrSO/Hk0seT1a+fI4ohPM05N3pQW8PASNQw4CC2Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-discovery",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-V19VL7i90ZVuv4Z5h+AKpLm+sMBshJ6sRmmOCrRClNt5tBT6noDpDr27tfBcGjDR8DljP2QBYW339o8JPJHv2A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-email",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.3",
+      "integrity": "sha512-qrKRnywhhlXshiDvvEYR89KrnyCjIDyuiXOYyT5QyIZ0RtzwuFFpCKc1Zig1ixIo+gN2ZWVSblAZYvHHZU6lqw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-google",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-LZ1um1GVk3wPLFqI7yKGHd6jhrALVUGi2MI9DNle6xP0cyLlnPO4zDs8Xxyy8Y6gs6YE4BYOF0iZTLmK0ztjKg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-http-destination",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.1",
+      "integrity": "sha512-r799I9R2pK3IfzuW6pnYXpNg97Jv4sPsm0yfGxWTb8EgyGAJjleCCz96YXhd1fGTciQaolGWqbfweO0gol7YuA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-local",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-QApVxHUs880Lhigs0mZKSZyPf1Qwrg9TtDrZmxLkm9SHubbLwbcg8RbFn+h/vt1KqZHW82e/heCUKoS1CJTsTw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-mandate-stores",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-1kGMvldskjOc3dOjLGzVfl7jH7SB1oHzWhR58jUeyVKPIcwJQEtCsIhjf4VkFsln02DecRSUne/o5rh5xS+wwQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-mandate-webcrypto",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-ky1QbcJsXLPPbPCtK+JTaUYlEMaz+98vDSTaI2C4hwEM8UER1xJOz4h9M1AYqT2yWSTkWtywNsCYh9MrgtBKcw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-microsoft",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-s6SAOJKhPJ+rgZ/BKragQmQzY+yPoMriQ6Q7uNYQNNlzMU08UxOe9QcVO+pAJ5gXBa5idYtI9BUfAANkVdsn7A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-oauth",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-w9SMqRhSpZ8HD/KxmOB6/cVYu/M8cO2FNkqVGZN+NSSkZIb1mu4ReDronQhsYCh0hekYndylufXaFav5K5K42A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-oauth-stores",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-pjj4/+8DeQMjps29sC2klEWTyqnlkJ71chuZO/bKuuyY/waon15C3DyYT3JmTKnw7eQDOMiGjrXW5ukx1Sxblg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-oauth-webcrypto",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-9D8zB9dvtsNSlqRRTMM+3aQi8eWERjLj+Qt8A+H19NsRoGkpzcBrJ+qBX9+0v6kod6Ip856y2YxGTQ8VezLDZA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-permissions",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-UQ2m1XWybcJhTH8rb7leetSYBhtCVcr/66HhPYVw59IkbP3HHhDym0iy3XB59JquGoH8/JDvx3W/ZKo4d43T/A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-j0WwNaM9msXEGRBo4TedtbT6VkbH+05+yQyBifwUUCQbbLn6NzrVyTOPjYPn/hlaU/zjuKhhhmr+VusRd2EzXA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-provider-conformance",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-feFsX+FGo+p/cFvpHhT8U04GO25H6gHW6KIaAuV1InA7sGYaiuxOXmvH/pd3UB+oM1S8bRiGm9TGCFYvpQs8AQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-secure-messaging",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-EoHUpwwuF675/6mDfFuURnmGS0V2+RY/5dlxG76Yk/SRuXTVjvpD8Hid9kRMkOIfsZRXBpowOe8ZWTn2nv9nYQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-secure-messaging-stores",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.3",
+      "integrity": "sha512-VkU8+H4aS66pbzIGjgGSd8FjyTgNpERZGMGnm0s15TCsmCH+iMuPNQGR715N8DKy+MzjRpzqFVIZl5pbWUUslA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-exchange-webauthn",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.3",
+      "integrity": "sha512-tfE52i8ypccthaz+iuVOm0Ijwkz3eeIzgEcoK6Rpi8bsE6Z7LEqt1LKu4zXE1pkCPC+NyX7PdJ1MER3EjkcoyA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-inbox",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.0",
+      "integrity": "sha512-qAmHqW8UFbeBo2hZyhnejqWWDkutpd2a4ZcTiuKhleJw0WQbMl0nYx/NptT/hnpEWjqOQHOlOVG6ioAGJZpPYg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-memory",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.0",
+      "integrity": "sha512-aEkzxF2JZax7Gad3Jorc0bUZEmZ8TsRI6CbiWNeh2PLRLw9/0+nzsisSi9pRZi9xkd/+MUVoSOD2N/iLCPE7Tw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-reputation",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.0",
+      "integrity": "sha512-HmClpirY+fu/3YwJ1UG5JXdRrShWUpZlxr0WhMATTVYBUTnYP8AyTimVkdwz9duVhiUGsinZfnL82jJq8ifMrQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-runtime",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0",
+      "integrity": "sha512-E7G9QnvwL0vElSQVBWfS4P3OuukgSn+nZM6dJ9q11tVEIVm86VlzW0yT1Q5RWdRz4P3ClcVdjuCCkrKZApNF1A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-sandbox",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.4",
+      "integrity": "sha512-v4BRPkgIb4aDF0pO6A0o2m/l1hC4+eBa6NEE2IxH9IV91Tf1T52Bj6Rw/KQz1GabKDm5gw8BKb5YX9HP6dXhjA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agent-trust",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.4",
+      "integrity": "sha512-19btv994WFzWggC/j82YH+mloow34tBXKCPHv+gJ8iECzRhD91M/wmXoHwY1LclsonKUIGB35ec1URaj43A3ug=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/agents-mcp",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.4",
+      "integrity": "sha512-3H5mGe+G8u0mNTqrsEzMofY9bL4cDl02gkVLaOmKXfTlFY+Y0YwII9IYsuPCJF5S2U0CKE5kQAF75Xy7TBSmRg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/ai",
+      "provider": null,
+      "state": "ready",
+      "version": "0.10.1",
+      "integrity": "sha512-LrjQA5zVHt5HY/HOGFjkqxmVGRB+f36vTvoQ1CjyB6jIxi8zDmRmZ0vA+syik4NV3THDkynVNIPbnnbhl6L71A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/analytics",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-jAvi2fgOFv++BC5EFHHYAWxdB64EyBRPscF0EwIyHRgV5IeV90hancv0iZ88hf0n8tD0cNn4qK12TrAN4yBhHQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/angular-check",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-ukkNbr9JKCQXnzJuRC3BJn6S9Knkdp3xXxb4m94PRpoF/v2KvJu2V3SAnm1j8wtolW8CrGrtaT6q3J8xjYI5SA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/arazzo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.5",
+      "integrity": "sha512-XwlWth/UIw3/tDzy9ogBn94zk66BTTum+7arNd51/e0jh3Mq4iOSwzHhWD9eSDT/M/LN6wOVFdY16ES4eJSJGg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/artifacts",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.0",
+      "integrity": "sha512-JvZrpXaBkH3ZcLss49WbbHX3wsfOWvCID6p82lo7RodWTmqvQ4Fp7mICZoRJAs3z2gIV0kfUYwT5XC7KqQp1rQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/attach",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0-beta.2",
+      "integrity": "sha512-wyq2xGgvYkFDduZBAhSm0cVmDbBx1PgE+bXHzBBrCl7xgOD/+RNgxKVFuzGtlvKf1MZDREmNPiA6hWEk0fwxZA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/attest",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.5",
+      "integrity": "sha512-G3xmpu80cB2BqzOLFReEAxw0e801Y3POrzEcZIxrOqWDtK0OIzJ6Ta1QFZmkk3h+2h19ozSG0xu4+trlh+oHeA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/attribution",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-I/qQNz4ToU80qsTiJarO6o+uIPxPCappar8VCchXepXKZTW2CuMy7bWl0dB4eXmP+Fd1m0MZYhISGqvNcB3vIw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/audience",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.6",
+      "integrity": "sha512-fexKaikX5dCPlknNH4cb4fVG/pFp97cJ70erIjw2zkMXHZS9aljWgxP93jVVr4CS3WGSV27NAjemt7SjYUtOZA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/audience-audiense",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-doPBxZ6R6rZ2ATU9zIb5M4pV9DP19B2OHXlgGjh2elrcDHliVgwYMWfS5jKUOK6qSXtF4P9hA+azUgYz5+KTUQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/audit",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.5",
+      "integrity": "sha512-wA/dHK/9YgmlhByHhnLy4nwoaCP3a0gEH0UD7z7ES7xidHa2qbOX4mkzz9eF29RtbLfWxq/S7TmrAUY3XpqWNg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/audit-elysia",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-x0Xlnkkc9EHsIUsAFdag+iUjdwUBcevIdtb9mLkxZuNPz64/RdsvhVfbo7uEPSiZNoLF+HWsiRpWeSojNGt4Nw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/audit-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0",
+      "integrity": "sha512-yLqjUvN34DNNdXYQz2xpOpch51ssfj5txTtH6SN9lsaxuPwjvLVvFnrtt7st1luEu+wNyTWBGcpMeD1MWLMpRw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/audit-s3",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-/Hv8ddNyJN0uMdnjGe4sDsaTy2ypiATq7Oce8hnV3zoIGnrV75FKb0IvTKM3j+e2SXqrM2v+MYsNB/OQn72Slg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/auth",
+      "provider": null,
+      "state": "ready",
+      "version": "0.113.2",
+      "integrity": "sha512-E1i0rK+IxjbW6O/v0TVSGaWorUW2XkV0jOvSGx63gNlD5EkokCqGh12nrXMW+Dv0HloVGVMTsM4lltbtGdiB4A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/auth-expo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.9",
+      "integrity": "sha512-NIdAFQ2Wppj63tefNnNBHWTw2B0n90vGam8PjDsLrwIQaIvErpaADEq3wd3g31lUtAyaUpnNy4rck0tGxQ4vLA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/auth-twilio",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.1",
+      "integrity": "sha512-+8+QrAciYMf3fMMyHrZ+jR3/I9Xpu4WJwqOgQzRKyqT3Yb79vRLuvRlR7fpaQGl9Zb4l3ZtJ3cFbLa+1KiOvPQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/autoscaler",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.4",
+      "integrity": "sha512-erGV7QmB2dK8tooN87CAKwuOtZ4PnDYQuOv8PELgpWWNwopvGi9Sm+HEBPla8HjhbTKWceVvRD3fs+mvUh0srQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/beacon",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.0-beta.45",
+      "integrity": "sha512-l1OoSKqnEWZlfu37S0UgMjLJaJvROKJOPVIVl7GXG/wjzplaEUNpAy33PnQt9IK422hZZM/bC847I7sPz0J6Xg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/billing",
+      "provider": null,
+      "state": "ready",
+      "version": "0.20.2",
+      "integrity": "sha512-QDdU3OwqjRGcnlJrHqy7eRrSsuHBkj3WH5+BXI9E2rwTbhWkvjTRcTNV979r7SaCe/ZqTWh/IjjKcKxrFffl3g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/blob",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.3",
+      "integrity": "sha512-oPJ3UcbcHyVo08DYYBQvJpUOojoabOH9JiqHj5Ul4BQjKXadyUb7VfzSQ8+uXyUOprEDAMCiHAReNZlC1aUeeg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/blog",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-t4im/Gmty8438Wve3MFpDWI9u3HMfAVW+WrQH6lKc6CRred6KxC+cNjkbvumh8ndM8AM6yz0TPJ1YAj+5FR48A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/browser-session",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-9mfXAaDUJ6NoM4X9jQ82ljgttkHekp8RLfpsFKi1AGTk2OzK1PZm54oPDXnxVOIzsLWGhQAaWrn6v5cZpyCH4g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/bvm",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.7",
+      "integrity": "sha512-2ZLrxyXtJpHY1yoQYxac7EB/vUFwSo/6NHRLhP3mUite7NUm479J1hv7b+gk3JttG2JhXrjEt506lKELA93OPg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/calendar",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.2",
+      "integrity": "sha512-YN1hLkITOCjKSQ5Kkv3h8+Uso36pangFIUY7LCXpkiK6ggFA8igfohmB5vDXDxz6AVXacD1hgko6qG1jEL7Sew=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/changelog",
+      "provider": null,
+      "state": "ready",
+      "version": "0.10.3",
+      "integrity": "sha512-gmDppNrcxGyyymcGBQ4odDmL3vYxGTlRposTprIe4T8fjJ+PHL6YGr0USeB21wdrYPCReC+DC2RfQU/eb2QMmQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/chat",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-Kz7H+vlEft+z99p9plrh4UeQMXn6ajIqiNdLUhgQ2nn3O8zQDwo0gfYcZwwv5jk0sNTGzh8SFhYLLyA+jE1ZZg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/chat-matrix",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-uSl2seBczSvmx1ma4trVfhQrEVLC51E9zEr4myz95vAw+vebtuTHBuTTmu9HTDUCAWkZc9N6FixFt2w3pwgP4A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/chat-slack",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-5JNoi7njuS9xS9Ju8DhFZ0zaeBpNGdioGOgqIHrSIM2KabXZuQ2GsOYlffEoTcymPQ/8pikGqbgM3adcHL5yqA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/cli",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0-beta.4",
+      "integrity": "sha512-VzF0hWqCjJFM+5iAA7JyKFXZzNVGr2ejVmOylacX9LB9IVFJqzowkW7aYJyqMzYP3QQTty+KlGbW3DpEKwShSg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/collectibles",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.4",
+      "integrity": "sha512-U4lffgxB18uO5csnJaEGXBhq5lcWAu/6LuDl7ERPjrAg+LuAk657W+FkMFoqnJwcCfPOYXhTLEYAHFdht36OmA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce",
+      "provider": null,
+      "state": "ready",
+      "version": "0.40.1-beta.65",
+      "integrity": "sha512-NKqZASTh9BDDhR3P4zJib+p3/5sSJXH1WCUetJY2NL3fl9RYjtjgTSosZPedS9WyLFwbgp46IrU+5SwjpHhcnQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-barcode-adapter-browser",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0",
+      "integrity": "sha512-sxYsE/vP9EUPk0GqstMIFbIB6eXQ1kT1Fs5FFwZbOmrJnNhZsTh4pz+zW64ucHMf28BeCoZamsHUxG2qdEVNEQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-barcode-adapter-zpl",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0",
+      "integrity": "sha512-/ws9U08Z8p61/UxmsaR3B7k5CxBiPqrCrvVyIyUL6svnYNuTKVkN2/mSUOBcsvfbhBUTLgQWzQAhGbJzslBmEw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-barcodes",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0",
+      "integrity": "sha512-xfyxpHNBlM8q8M8mBaoR5ITAREPC4Xsi08X8ziOnD+Y/aiArOp7d+C//bjl/uGZfW1Qxaxt8XRz3dSqdmqaqqQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-barcodes-bwip",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0",
+      "integrity": "sha512-Ey4vd5+1mXQ/kPFkXcAWRgneGZserB/5MnHFXdP+Vs5mGW16N6fq3pau1Yv/MXJ9FuKWqyxNaucVOaUs48Ye7g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-customcat",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.20-beta.8",
+      "integrity": "sha512-bOjKmA2C1vEKwk4wpiiCRCVklU9j/y4UozOkagz8PV143lCiO4z4auuwZUKEncwXH0ubQh5s4YWGL0S9hTSySA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-dubow",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.0-beta.2",
+      "integrity": "sha512-UdguTA4q93ANuQcctec3zxzpUg2gk5jBmOIrnfp8vaUx7DzAigTDnDaVEDhS8QGy/W1+//ZBo43ixXiLGy5WVw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-easypost",
+      "provider": null,
+      "state": "ready",
+      "version": "0.19.19-beta.4",
+      "integrity": "sha512-One+6Hqy4nKm/+/3C/txicqIqe84jooEuijaTVT97DGTSADC90dDz9ztGLIiBrhCrEY7gRXTKJuKtKBjUPQLxQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-machines",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0-beta.3",
+      "integrity": "sha512-fmWV36g2Jz2fsBvuHF6k1mgqQDCQG74CBss59xVMpPI3gCLf6a4HHsPWaaxX1LRMaJApjNFiPEodBgNshf2N+w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-operations",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0",
+      "integrity": "sha512-EgHgcmuLmL1+AzRyvwciRzy31coZdmOcROCjFquhJ3OSX9Nf6/rUuwjzh2SzwhOwT+v8x/1omjxrEZWnbgxSdw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-operations-procurement",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0",
+      "integrity": "sha512-WoADv+hLMMfRRqHtLBWhpf9MPqGSTeBf7NkH+pTOoNyHVd9D0SGKPNyEe0K0fnIaen1xrWaaJHQcGMsacB/l4Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-operations-promostandards",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0",
+      "integrity": "sha512-RvDoDDKDc2sVcXRj1vXfTcRZPJ6ct12T63O7ECnBKPZj+mpeKvt8YB8iyBa4S52iypFn3X1YYX0XhAqexhfwLQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-programs",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.0-beta.1",
+      "integrity": "sha512-CF2cZ/YOFkGC1O6Mh9hS2ojCazQhV9s2vZH/20OZbqpO9o91+lBdUYrbiDccsCOM8BB30HN6wNOEqIB5SpfjGQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-resend",
+      "provider": null,
+      "state": "ready",
+      "version": "0.19.19-beta.5",
+      "integrity": "sha512-F0nrtLKMbWW40CEOl+GbqCvA415VuBmOG4CNX9NT10fIy3e+xAtC6/c0W/hqAnwr9ryigev2/2e/5pr0K49j/A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-square",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0-beta.3",
+      "integrity": "sha512-lQS3C3BaKDX4+3inq38p9lx9pW3CQM30LNX9Bd9wGOcDXTZZqyi9iD63BghHR+yMwtvvyjCOEnVCiirGO6Alyw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-stores",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.0-beta.5",
+      "integrity": "sha512-ub6Dvz8Ur621jBnaQarYQT5mSPx/+N0vYr9zN3RKUcWMy1eXrEqUVmyQi1b982YPmi+wJ1MRFPUnrVNGL2E9dg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-stripe",
+      "provider": null,
+      "state": "ready",
+      "version": "0.25.1-beta.15",
+      "integrity": "sha512-divwynfHKU6sLbTEBEHCRk4hjeYuziVjq893wpvTvFWGQCXY1T6J9Nh3Bs9JmNGGvDdB1kp7LhIT5XPCkHVLBw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/commerce-wishes",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.0-beta.2",
+      "integrity": "sha512-8OLwoKXyoiRtydwD3lKSAh/ppZ9HJT6NCnm1bOLURrniQ6//yRVJPWkdNlnvewyH2EyTiFhpJm/LUXCLtS8+nw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/compliance",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.2",
+      "integrity": "sha512-Ev1HQk1/Lq7H8rxdt174VcXO948HNf66BnLcfvev+QNu4rWUTGzBp09WNEZ8/N4yVD4tNIEyDePrvtGzdNwPTg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/compute",
+      "provider": 1,
+      "state": "ready",
+      "version": "0.12.1",
+      "integrity": "sha512-UD1fLIhqxyWkamydZCW1z/IR15BkMYVegRdy4CEkhQ6Qz/hmACDbyWrFwhv2v1HVQr8EVgeeeY0TzUcExJ+LWg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/consent",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.5",
+      "integrity": "sha512-IGtIxDlDn/zo69T08W5hKLq8Cc2caNjG1X+D44OewDxhTAgksZV3TTYWwFZjtCkh3bpmwW3ZWV+ifeq5VBzgGQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/crm",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.10-alpha.14",
+      "integrity": "sha512-rE7k1kPrBZYtxvXo58IG4F8H1iyqE8fb4NQEX10ETUwKT9cGZh3y6RgRwt/UaXYUShK4APqKo5YKtBPaH0sPuA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dataset-github",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.3",
+      "integrity": "sha512-yjbp/GJ1EHz9PiEGGhogDQ+FSOXVrwy37uOuYtTVHJqsplVk0DIEHne8gLqAhRrfLQZ9Dl5gVp7agCog18QuEQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dataset-gleif",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-I7Cn3HEJk55AMoTUfzR4PRdQi8GCfWodQomMKXdOuWcgfSXS4kb55jI/bht8FQxvHddTvrdHEthIIjhNS+H0IQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dataset-sec-edgar",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-Q27IBa/a1uLbTFlAM35PAxRUNy7wF2CMEznbFD2S35b4h2fKyoq8wNlsualjaPtA1cbnFU15Fps5GOOJPS1O+A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dbml",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.2",
+      "integrity": "sha512-i4aAIg2ohTDAhZGuxT7TOgDBadC3LAfYqmI9WszmbAFXyjqA7sD4wySiejcrBMJML4/AHuhmd0AfdljmOxg2ug=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/demo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.3",
+      "integrity": "sha512-talu0ii5CYxoNFojVBMfsUzP7DiwmtOVJmAEx6n9yidragj5dyFa7tNDlDnCDVbXB7TyDaZRayDBBIRcZcD9JA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/deploy",
+      "provider": null,
+      "state": "ready",
+      "version": "0.34.3",
+      "integrity": "sha512-HNUPk2i2ZcXttLWdNZSmot+IzumQ2xv328cOwY1dpdU6/HGWp4UHqPDXAf//sJif+uUH/RBlgN5XLXO5R7bvhg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/devices",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.3",
+      "integrity": "sha512-Hg1WDbOEX66gz0zlSQmcfvh0Tf+8Kvnx+sdKrvjDgD3hN90r/tCam3R/mKrhv8di0O+vcxNlZH2haj1fCPj6fA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/devices-capacitor",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.3",
+      "integrity": "sha512-m/u+2b7/+aJemJAmc5Ymy6jr7a0MzbOQ8Ux2i88uOQCBOo85CDLxbprzKpOo/OPbTUps/pW7sJz6o4mymeUmYQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/devices-expo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.14",
+      "integrity": "sha512-KmOkTkJPp2YiVrq50/qJuWg+ir/oStidwN4G/gLR+sTOP/NeGwyR6tlWy9hczsyZF9KJ9amnlHauP4wlI61XZQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/diagnostics",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.2",
+      "integrity": "sha512-+5BVqm8PRW+/4EonnEvdYmkL/l3H5t73wORotVtR5Vg9SjBqv1fdL3DBNhbIq7yyHOylJZ5tj7Uvt0PR1KxbuA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/discover",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-kN+V/m00ZQGfeTUVXyG9WosH3kzbbkPY4S/tuZkbrB8OehrfUa2M+D6MZGmljGSub+fbE8w61GUQ+CNhdBCN/Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch",
+      "provider": null,
+      "state": "ready",
+      "version": "0.9.5",
+      "integrity": "sha512-C6L5wgf5+yYE4tMYBsTIG6wp7vDZhpljMf0udltcoOFR89gZ+/70MEcpB+RkqjWTmbhflUMld177fDz+8HsfBw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-apns",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-9VHu6/xg/UNKVenA4dvfsWcjXUh7YuhK2+/aI81QxYjJiTW9G4r5+QSuhkWxyxRaJrwAuNLCKhQwqorh2itIzg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-aws-end-user-messaging",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-ZUMnPNPg7+bTsAA7OaDzTqTp0UupGXyeUDWhaNGVnfyIXvR9ssk3hBBLwpipasSoCn6tvaMk3on3P3VMhvh92Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-fcm",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-47wA4vwocCWDlAs+isBNqFH3tOYITy9/beCPCO7TkMXLCsOgSYhHXkRSjUHH7I2x4n1iFZRDRdG/nWTz0lNlRQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-infobip",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-fpVZL42CdK+j5IDq1dfNSS+Vh679hTMP/EsLcfW2ne+McicH2M4aHeC4+zRxD/wlQNe/0tVrnC7c+J4yzsjI9A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-postmark",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-N3OilryRCSTFBGD+VsfbS3ngLw0i4dAD+lqPeyZVTT4q7sokXrvJd8R4soD9mKsr+Roz4GUAxIHwrgwA4LHhRA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-push-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-Pjd8aqsLhUST+8zRdaH5MryxCqDJJr6S8QfNtYB/clpeMc8oQk/hRNd4mRKd2qEodbYPrxEg781ZYT9kzQxeGQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-resend",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.0",
+      "integrity": "sha512-zR0/DDwih/XQKhRMd2xAAxRi7eVteOKkKJNaZf7NHpabWRySDqL22GBgjS7GtOL2jDWay5OlBW9mX8LN0ZHmeA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-sinch",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-gpAMT+fg0Mf6MjfhmDHB6kmX7TC/z4uii1evYjcTwqIRI0Kk/gXaBryL+JBWy7HygxTbDntBX97G6QVpM4NIXA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-smsboosting",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1",
+      "integrity": "sha512-5GXJKQdsgGydXyy4iKeFzu4RxfIPq8ZxkI4LjAX88iTIBeXjoaEcRAkzzyfhTqVwOs5zkPDd8bxO10E/xKwvjw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-telnyx",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-s6LLeXOapeZUUhdz/7bedIJn6n9mschGCc2S3mDMkaV8wv+i9DC9fD2tfp8QllusObJWyL3JU992Cg//pFngwg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-twilio",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.3",
+      "integrity": "sha512-ewOUi2tOgAYW6L/mUJ86EBIDakfquGSdlpr3ogJtVqiVXGnS0/0kV2aY9KTfQslMzSzW/zNxacqpoPeklbUIgA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-vonage",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-ucqIPVyljIKgAzhIk7A1OL3GuzB0SmSNR7GXCsAQrFYwBxBBd0Hgg4zm3oh6h1/nppa2aghiMAZL/BVsvdtRxQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/dispatch-whatsapp-cloud",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1",
+      "integrity": "sha512-9a82Nkl8LUZlu40NokOatXIp9PMIlN661+7S3/vllxBWQ5U9rYZx1Ng3tmz9uCcW69v3sgA77zOAZSL0wU/dug=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/doctor",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.1",
+      "integrity": "sha512-cW9ZJHApj/rQcSES7O28DI9HtzC/3xoo+d2PaR7/SAzZLZldKGs81lXS4r5/38XdZozHkHaSqaYjvdWQL5lJvw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/documents",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-E5mSFlxGalX0UPSjnNuBhECC8yqEMgkUxISdHulPZpaChwzvMZmnkF9NRcZ/2qKGAewKqR5iMPCgxN4SC0axfA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/e2ee",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.1",
+      "integrity": "sha512-ihZTuhps57sjvKgjYZ/40uK5fgNTbo8QdMRLmKJVcadM2/9URpVMLA/rms7OH3osIBsjshNAf/fLI0cEOjOvGw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/e2ee-mls",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.0",
+      "integrity": "sha512-wk76rDcgolLMt5r+O83bz0j354hT2t01D74mHBpajfw/QZIi89tR7isb6j5pMt1Syex8+bgXJSzEYpMIt/Teag=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/e2ee-webcrypto",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0",
+      "integrity": "sha512-gZ0puazk4fJvjD25B6gB8MLRsV9r/DG95ln4gSriSS4KcJTdbEzm+eDOEo3QqpcCHHtdc2Uv54YkkEABFYT2cQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/eden",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-J1zroCJ/XuqTEbPWA7KFe9GZj4C3DqOcNHcILvnUwo4CVGvPJXWA2V6nFGVLpqXp26D2kUDTP1EifTHgoqFq8g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/egress",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.5",
+      "integrity": "sha512-W9ou7BmVJrulBJYNiZlrKEcnykhDFY73O5u43aMVJURkSX3t8Na48vzKeDbJVO0NQQ8k/ePWXJto4z0MYY27dw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/email",
+      "provider": null,
+      "state": "ready",
+      "version": "0.12.2",
+      "integrity": "sha512-atcej//qo4y7BQ5RzNe6Doh3Nifg04JLP+MwbVK9LYTeVg03aVgJhhHpXYNNiWgEVZ/qOeBeRrjTodGxOaYyVw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/engagement",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.13",
+      "integrity": "sha512-ZsWzma49LLQqPwTKusRPLWyDwtSGZzW7fK4hddeBnKtfFPQfpoll8GduxTOJhvszIwS1vx53RX9BPfiO6BgKSA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/engagement-apollo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.19",
+      "integrity": "sha512-AWI6XBRYha3YgUdt8HZBcNKgv3j4vkz1BTrQSOh9RigGM7X5KvSuNkzbTCvPC96uWxaZf+A7GBYAUArW9Hsd/w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/engagement-moltsets",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.2",
+      "integrity": "sha512-tq2+DAfJwbpTG7QxFm7O2GChbms9B6+6uSKMq6sfMBEH1uubtRLfmAZht6wY6u0G+VBvebUUnH4S2vEK0K57IA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/enrich",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.7",
+      "integrity": "sha512-PGikJ+FdX7HGbeJnRjv8i/2zofSDqWegiJbvdWIRVWx1ts7VXk6ppUM2tjEthalmcFk6a/Ca2QeOcQtYs+vx/w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/errors",
+      "provider": null,
+      "state": "ready",
+      "version": "0.12.3",
+      "integrity": "sha512-cqpn0gof3C8GoWvhGe6iH5gpHIuI6suwsuUFw0hdhm+TwNOLcWBH+Gn1MHxW5nE+3zfR/132ZAoVWW0GSbxuOw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/errors-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.0",
+      "integrity": "sha512-kLAyogig+oQlc3+wdmU9pEi3ogf35SE/YgBjFTrQ9JK59iXKfu6EvzN0dHa5oTCD8mG/E6n7F0y3zR6m/zd1ZA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/esign",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.3",
+      "integrity": "sha512-GCuqVUKmT4WlM33xw8SwKEW8ryqRdIV1F8ra8J+xZjB432ZwzJgx5RJEtP6RVTuVmdNrK5iwWPOQaSlFGikjEw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/esign-docusign",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-t/icgpf7PYNanKtFs5AlHlUJ0FArdT3JyUzWfuiWuW2fUT2uoPIsR3UkDbznFvbAIGmXwYdYf0TeaTFE6Ct5OQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/esign-dropbox-sign",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-xP+Y64O19kAPzXGTbBsdldVFVPqi6W/FxlZCnRIUyrsHkt71+ExVKZWVGmXcz/0gii7EP0vEczrcS/15x+Jw1w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/execution",
+      "provider": null,
+      "state": "ready",
+      "version": "0.15.0",
+      "integrity": "sha512-0TLanpj9oIRSmRlkJCjvX4rIkMTrI/OVDjCQfAHp2K5Oq1kqhvGWNsQcirvt2hh/GMm5jbXBW2+gqTSNRY8UgA=="
+    },
+    {
+      "contract": 1,
+      "name": "@absolutejs/git",
+      "provider": null,
+      "state": "ready",
+      "version": "0.30.3",
+      "integrity": "sha512-gxctX64g0OdbBJZc2NJamyI2Y9KHJXgLrm/owke1TSa0enst65mosMqUh3o5h6rjERqP4bL3J9FTsb8UOLqYBg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/handoff",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-Gp6/JAqKQbKESDm/3QLDh9t7QPbllz7u/vgmXrIR3WrPFAlAGOyjOwFLtRlR2xpFiqYv9tODi1NcJENsFoWK1Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/hcss",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1",
+      "integrity": "sha512-FAi+OsjTiTYeyt7SCFpkRP6kz4TURapjHkTdxnADBLvIpyDs/HYZIpaWalDqy10WJHTAe0cWN0hLpMQRlhRSuw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/health",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.2",
+      "integrity": "sha512-3BHh4duezyYt2+33KVYQdBBO9EbkC29Y6MsyBBlZ6Yv718Ipt17cG6AuV5d0Lu5NKikPLXj4wfN1DVI4xWRZvw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/hotkeys",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-+Qg/EXkKhHtRLXPodVtD37OZBHPAIsNDK/D/NH8Tc6YCu7QSGleXwb6pCBC+W7ES/9BWQvUEpIGAsOwbi5X3dw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/http",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.3",
+      "integrity": "sha512-Gx6duMTEv/wVKdq4tavAd5Dvcyvt5l5v7BOn7eUiS+zdN/tk4UA96U+bqywB3YKU6xVO3V+/sfGlz64lrnMmAg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/incidents",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.7",
+      "integrity": "sha512-CXOr8bu4diPl89wT/uvX6rJ/SIeU6092Zl26kUmBYtYDXNBU68rsw6+rCCjpmKX/eAfWc1ymZ2TKa8obCn5/qQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/insights",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0-beta.5",
+      "integrity": "sha512-oZsntHkGjRSj2ahZAnwUyHKZbkUwfj0ZiFsCdCm+2GCo5f7Mlr9Fm4TEI2DeBn93B4fSLLSM0qvMGLZqFvxQvQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/isolated-jsc",
+      "provider": null,
+      "state": "ready",
+      "version": "0.15.3",
+      "integrity": "sha512-zwPLiaaDJCANCnv1EhSbpkE13HuhdWF1JKqVumUtRHvBli0gx8S5Us8FYaw5AavEQvzzlV/tiCILduJiFPSU9A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/job-sources",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-nvZLe5Vf4VkZ7T9AZp8NQQ84NF4UvtsMMKpfwjhz7yg405ljNIpNuAT2lj7VAAS0SfKwWoPAAltYrq7RyS5ZCw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/key-transparency",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-RynNaGgcjyUptRugz+JP6JkOnmgNllWzSlZlDu6cnOZkSk+kJQyFUKlE5L081lVHeB6m4WPmiyAp1VxzGjsDTg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/key-transparency-memory",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-SuCeUMUNNmDwXtosNqJCNcKWGxHpR0FjWk0iJxHNg/kH2jY+vK/1CQLBld1ZZDPI4PZORAWZ1Elgl/Go5FXYoA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/linked-providers",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.10",
+      "integrity": "sha512-R+Z0fMshHHj62qKninQmspeK5Exl0OPPSnCCzw21ssFpqpMPAQIBlcXCKvj1Lol0SfxV9PrPPgKEFLrw9wo6YQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/logs",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-OZECyyg3FYFhj4zBII1TxmyJqj2LlzWG3ujxiBXkUDTOrWYn+qerUmNUdZPBOnLHw4nYq3fcZ8xo5u2OdyBnhQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/machines-bridge",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.0-beta.2",
+      "integrity": "sha512-ZZJmgv74Uod3PlOBPdJ2yLvf1VNlxSPxDkUXR9jQnVkmR6DM5L2/oZJqC9oKkRa9MulHMQlZRXc7CM2BXB6agg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/manifest",
+      "provider": null,
+      "state": "ready",
+      "version": "0.10.1",
+      "integrity": "sha512-XG6e8r40QsmTN/JeWQ1iHoc22+I4oKL2QBhrTkLf6jNTv2YaXR6eJO/0kvv8yof+FZ5z1wypa+a03Nj07WbcGg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/marketplace",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.11",
+      "integrity": "sha512-PbdDvvkuxdAP1v5HOJEP3C+BYlKQLxBO7Ip2O1CLGm56XXQ8C62zs7SybRRfy/gaULbYxIY0t38SaipSJ3cymA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/mcp",
+      "provider": null,
+      "state": "ready",
+      "version": "0.34.1",
+      "integrity": "sha512-g6kUBQ3fD42/QKr58+x/d1UFdOR0CLDRxmtmFsSQbCKN25YNvp0ceM1rYad+aRHuqnudgAxBskOXSYsIWUzimw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/media",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.26",
+      "integrity": "sha512-+1ttrurQ4scuEsILB8TIj//WO+OMQH3C+46UXUrL5ESMqbzfedu6H6pWzBkuE3LckXXlsLjQYZezz0btrAv4Xg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/meeting",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.15",
+      "integrity": "sha512-kCv45/cR0/f+OwzCCRMD47/hhCXMlvbVyqN7nO848u6/bQNy2/54UmtX6BwmEJbRU/PmexNip1g7Efz/iNSB7A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/meeting-discord",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.19",
+      "integrity": "sha512-BYbR/dYz6VHJm+IyF5Z9YAvi6eW7UT2IIekJRwmzZDW7Amo/LqH/6hrjxeUUKUIEy/FEpgXBIjF+6TUMrnJGJw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/meeting-recall",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.17",
+      "integrity": "sha512-R+io5o9EksJH6BrF2Tq15L/1jKc3HXMHRMkVh9n2VGoCEH02e9LI5PBb8Qa6iPG6emlaiLl8xSbGNZxBUM+8Kw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/metering",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.2",
+      "integrity": "sha512-/KT+L4MPLXUEKobSrIPCmx7HTOPZoxcIuoykS8+qZkIOlRePaE7gyFR1mXkgKDi1eW1A4MDivcgWZ13yLEMZaA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/metrics",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.2",
+      "integrity": "sha512-1FqPzTP0L0LC9NjE6Ds7FD7p1vd1dH+nUoQ/eo78swupb1n298dpQC371Jm6EgltSXMzLAkk+KtPbARMRsE9eA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/observability",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.3",
+      "integrity": "sha512-wfn+xN4xxljLFInETeEuOk1TUcFprbtFWiCDkZme6J3/AqbTJu9l2iNw3wbJucsdbUudsZuVFTFcnNHE/zzdpg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/onchain",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.4",
+      "integrity": "sha512-Ql4Iwtbuy6uLvnSZqJa/Z7nb4tAwW9ZAaU7ejZofJdzPVh3oS4IaioWSven40NK4K++NnZEbAdnymvHSxYadQA=="
+    },
+    {
+      "contract": 1,
+      "name": "@absolutejs/onchain-base",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-/IWhSav5ARwHwZ5qGJbkX+GvJYRHM5lLxvkExMUevvonRgZ4af+GFuiJdqf6/V0IAxm8ybmGbvoRwdiZeQxESw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/outcomes",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.0",
+      "integrity": "sha512-focPYZOnYGTaLC3ksKa9C81+Ekqg6LFUPfPSRYCqRR85vSheHKrvAo2iofonzg6pDjH9xBRq0Rippj9Gfo5jhg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/partnership",
+      "provider": null,
+      "state": "ready",
+      "version": "0.24.0",
+      "integrity": "sha512-w+xoNaUiL2V+tyoLckyWyefkqRwiNb7iJBjhmNm89dpchs7PFQDeD720UY29fn/31N+RhWK6A+jMlIl00tlNIA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/performance",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1-beta.6",
+      "integrity": "sha512-A5DOrla+Mtbndqj/g9fZP8xQIV5HoccDdJ/No8nb/zu/hJsi7A6I0g5+uHnbbdWjPgWsTl+57qeBbvMKv1aU+A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/policy",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.0",
+      "integrity": "sha512-GmJYH0HBzHwT7cGa3WKmt1j4SNU7bgDCB4jn3WKXXzxddnLOz16bxfaU5ReDCe7lrCCkkG5ArXiglv7JAo5EmA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/procore",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-vNHnd5VDA/q+PtN9QYhWDXZuKDiP7+D4TRGaVsmhLA7AybRAG0WYpUmaf2mw/oGPe+cOUmjneNd4H2Rp9DH4Dg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/product-analytics",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.6",
+      "integrity": "sha512-yXo0hGetdt+Sf7aApSmOC6ComyVnmQ7khqM8TDWk5u2/QyNFDn3ztcWbHZRfy5pf9PQLyHfq/m5qO36yGJ6Ouw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/pwa",
+      "provider": null,
+      "state": "ready",
+      "version": "0.18.5",
+      "integrity": "sha512-MGno7YuOjZfGF7I8VjXyD2dilYstCdmSe3A7Ktj6knabOuICFBQvJSOFxuAVy+VvWm3sUInngl/H/OqRVikA9g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/queue",
+      "provider": 1,
+      "state": "ready",
+      "version": "0.10.5",
+      "integrity": "sha512-dS7MPK1vMLIjygAT3wNnUA+eAor/WpOX5+FzmQ7JyGaZiqx2Ktq8vL1ybAnd0SJt/dWf6gP8+8knwc7BHQF8qw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/queue-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-VFp6F862vmRQ8IqG3XFGm3uU1Z/R+eio3IrKiqSEXI3w/YACJKECtfcD8VRJiFMstGfFfR5CXvudBHWKbbtaIw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/queue-redis",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.6",
+      "integrity": "sha512-w2oU18wKY/6LEm0mAf+F1yOyJE6mx0yz/Vi1wcpJUdegNut68YWaIWhbt/re3MaGuiRKm6Pqdn91NpjTiIo2ug=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/quickbooks",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-vmcN/y42+g8JAl0m5YfbTpKJ6souNHhp8Y1EAtarzDdfEFC3SlByYv8ivXtDONuGoNWeYFq7S3ynbeI0IR1uIw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/rag",
+      "provider": null,
+      "state": "ready",
+      "version": "0.28.5",
+      "integrity": "sha512-Ij658Z+nIWtKGPh+g3JoUiI/8qC+aIMJgRrxQmqzRB+saOTWr6+qd0hUH/K0n4ZHTZoYcUCc0/3IM/DjtrDwFg=="
+    },
+    {
+      "contract": 1,
+      "name": "@absolutejs/rag-pinecone",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1",
+      "integrity": "sha512-0bFtN47PjcOljg4YK9f3601JJi5kJFvHgGm6cZlSg2guRc4YwCa5pWw4EB1n4UjnNUjGtah2WnKqYbai7ZdH1Q=="
+    },
+    {
+      "contract": 1,
+      "name": "@absolutejs/rag-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1",
+      "integrity": "sha512-GIGHZjY/wGuAYqUecYC34OX+OwNhlMaJ1TwjwAZPBmcrawhJJLyvgS0HhXsYkUkNNnAvdWIHgj69KfV9AqXSCQ=="
+    },
+    {
+      "contract": 1,
+      "name": "@absolutejs/rag-sqlite",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.14",
+      "integrity": "sha512-Kg5JklSrOLF6ix+K2YRvVvclK69kuBU9WL1dGJk2SBtv2gU9aKRpX0VKBlr4VQsbmv3I3zWxrAVaUV5PmJRWxQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/rapier3d",
+      "provider": null,
+      "state": "ready",
+      "version": "0.22.1",
+      "integrity": "sha512-cVSf8IyakgIm2WEfP5iD+l0Hd4iCcYxVKZuNdVPgG/8+4iaOgQeL208N9oeyE5sYarR0/CYs7RlLv3WVl5DMXg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/rate-limit",
+      "provider": null,
+      "state": "ready",
+      "version": "0.8.3",
+      "integrity": "sha512-rnq/5HvOsWMcdfLf/ApheHLyo6F5iZMprtxSLry6qCXWYiQ+O90iT/YMaGqIsOuZPAL6j1sKh0EX+IGCWOkNXw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/reliability",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-XAz1sfJEwN9RJkTQwEsetKMQidKHHENaIyzvNTFUqa2AzwFSXR4S8nHoQTqcQBZLF99nLLDm9HzMa0/ydQGDSA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/rendering",
+      "provider": null,
+      "state": "ready",
+      "version": "0.15.1",
+      "integrity": "sha512-40g7UwRlVF7b1R11QKO+KCxHsLcldesDuN72M3v8RxTQaRD9RLuT2sl/lq74WYi4O28zl90HfUbgVGg8P9azAw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/renown",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.13",
+      "integrity": "sha512-uETGRMCQWsw967q8t1u1YPEdv2mBaV1CPWzLaaEVrTamigkYKbPJJkfDz5brC0+NE40o2h92lQluxg/jiwMgNg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/replay",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.0",
+      "integrity": "sha512-OOX0NKE4ykOVAJtWZymxop7CAEODOvZeuCWxGq9OEe6xTdDV8G8iaKZNXqcse9eY22/gb9NCtRlPij3fgwHwrA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/reports",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-YjamTdh6mEPA7mQ9A9HsTWkF7OFSSOrALlWo/SmuayspslA31DkjwGZg+P3aw4THjwbYiILFEiT/S0M1pnO2Uw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/router",
+      "provider": null,
+      "state": "ready",
+      "version": "0.11.3",
+      "integrity": "sha512-VwH30WCU85Omi3VYeCxjpNAqkmDNDW2TllnM/1DGTwgPaZc5iOQ41RTcSj/vJOPC+DUWuUb45VhKeExPSpoIJw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/rules",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-M1Z0Rv6483kjsxwwW49oeYm+iHy+FDgzjjyvghtxC14JeYops3SiE2pYo7czSN2teT4+1LnixmoAtNDCZELpMw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/runtime",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.6",
+      "integrity": "sha512-BFP94fIDc9OiU+JyRc2sxOrjRSvIS07n+bidSTupF66QbJLnoC4OWOZ32Utl2iwf7tNYiUb15S3QS+2tEagS4w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/scoped-state",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-uliw9vEH02k4CmUO6NRNoOoxy4e76Oa+tFL8VaU5eVJJs7ZHTpUnlG9e5umn1MK3K1WOBnCbaMcPojO8puq3lg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/search",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.3",
+      "integrity": "sha512-ZHW2CZAyLn8uzyDz2MNDKmm943dNvPsGex5tfk4Q9zG1bkhj7iIUaKKTpQsGXITApKUcUSQqqKyoMR3GTk+/mg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secrets",
+      "provider": null,
+      "state": "ready",
+      "version": "0.10.0",
+      "integrity": "sha512-B2xLBVkXFcus6lrx1KnxUeNpXvK1MTOryFeGyHqleq0kghuc68O6owKeFuUun+NtzkS5eP5LuZ7u7VDO9dlBiQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.2",
+      "integrity": "sha512-+QyPqIdwiYROiab7KZ64R5qMOpu/blmvFy5ZxGx0LD4aqtDyQ1m1Zitf+tBsgVUhG3bi9nnGagwU754Xe3ZATQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-federation",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.1",
+      "integrity": "sha512-f3pMu/HUHxNwHVzDH2jouA90SLTXie/dtdd/D6ELVRGzLHBevJqqr9a3kHWzNkOGfxpx6PdEaDzD7woVHGZjTg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-federation-delivery",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.2",
+      "integrity": "sha512-yoqA836TKCuNEFini8cP1CwvvKM22Y4FAb5ImIzQ+ymYMg36CO1B0Mo5dN8raF6tBXo4vJI78pksaipeLQkdBA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-federation-https",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4",
+      "integrity": "sha512-5PnJS/a3cWJMJznSiYXMgfCsrifX5lTyK8h0Fy/OvG3QKXIVg83sPYN8gbJXs5KfaFnTOn6a32GEVkcpDiL3tA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-federation-mimi",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.2",
+      "integrity": "sha512-8eFM6uiOCsJZreDZ0GT7l1gfXKlIRQGTyvarTTZgN+XA+N2l3xkd39J+E4Q36PNSRpJ769U8CxEf9BLjU5Y/Kw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-federation-webcrypto",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.2",
+      "integrity": "sha512-1XzWDVIDcaGDw5e6eoy0mbpAtRlqQQOpLxi+yVgXWFNnaxtijFgOate0WZUSnZFQY6rgJbZG4zXzndjfNE1jkA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.2",
+      "integrity": "sha512-hrwwohG+nzEbZJyo7jZnAhwan0lbP8ti1DTWpWJr1Dyf9u78TUCJNbZosj3GEZS6U+oYEUB63jqar53cIFKhLA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-redis",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.1",
+      "integrity": "sha512-396YaqrurQjUBCjk9eaBuWre4mHBWkpQsdjE/N44sxOHQKkyQU+/13zjaYtpdbFIUJSGM/cXga3an1OLaNaEwQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-messaging-store-conformance",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.1",
+      "integrity": "sha512-ZItJYEnemSLndJY0AXSDRp2YaIR+YFjampD5otWU1Ol/HwAQAcNeVVPztjDexN4+G43o+qsNWr1ZjiRQuqaJCw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-transfer",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-1XzfB2NebpRib+cx2/gUUyjVgLss/98FvR4EaI6dIqSmygWOUSu9/SCuGUxwmOZXdnfo0gMj4PRC4iZemem46w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-transfer-local",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-okACyYEj3uV/eGPvgHonqWEKb7VDlmNg5enEvPGsiEUki+DE+BW/r+7UDqjifpt3hv04gBQq9lYsMsnjaEZ+nQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-transfer-s3",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-qsHz7+b6oJ0f8a7SZZPU1FAEfqTuZhgcTmPgYb02IHpW5gBat+IYVFr2+ABKGZuVpa+89ts8ehX4L1ox8LpjGQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/secure-transfer-webcrypto",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-J+LBI3eYk7EYXRFCWjf8TeWObO+DfkgfTsBWi8G9uYl+BRSrLF0Bj4R/LG4vfpZR++GL9ruBnQOTEBe5+RBIaQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/slo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-HUg+evi5gTDeVyUASR14uigmdaozpaIymMnlLGARaboTe6dfhCT3HuHOcHxDNjTnN77eg8Wk8dei3NZHselTsA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/stock-images",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-OzHSGQMIHRDFdFV9ovLfM1POGQwUodRrhdRd6OMKo3vZaycasKzOlBEYogNnhcIayn8HJ2bWDqVWA2LZ27GDIQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/stock-images-pexels",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-bnSIwP3KaTKqLESS1GM+lzQamGzwudLM4dcIJqTGno0/lqBOCrhTTaGcGoWonKr2vQtXs4O2pFQDWkbTy6ZhMQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/stock-images-unsplash",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-/QuY3am1sSs1lGsAfoY3DPq1tobLV/BEU+XrXx+IQmg6GYwqu3+2fOT/OcKwIjdOiIA1c/1N7kIMD2Y/5pMtKg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/support",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.0-beta.6",
+      "integrity": "sha512-WmiyAvfgBcudxaDWb86hzZatA3zoXoiva4JPLhF0bRMg9WUJWslbddbV9kUF1kM8Yvj+S8SP5h2awzYN8Qewbg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/svg-parts",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.0-beta.4",
+      "integrity": "sha512-vI0XFHiGRjvDDC7bX5v43yOAJoqWi7WQ4nRiqmbqmwbNjoTXduzTkWFjzbJg3W6KrIVQ6PXLm90bBuHE8is79Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync",
+      "provider": null,
+      "state": "ready",
+      "version": "4.0.1",
+      "integrity": "sha512-OFD1TGjUsj5Ou6j/JoIO6fLaFqUfzjW7L55JmIG5izerC+36KA8N3W2SllagxklTYaq5nLOcHCsHn5JmnDjfSQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-automerge",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.7",
+      "integrity": "sha512-pv1OpYlcbUZMfS/zAaWLi6EYlUQpkzDz6FyD6oyw//TNOW8VASrjOs21QATgCpAwGuY2wS7/5/T52vni5b35Eg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-bus-pg",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.6",
+      "integrity": "sha512-a8QAWAJTzBh6gZZXVBPL7Qgcqxqrth15xHTfP58MlPGNRsiAjhdrBlNyWZoApxqIlXG2Vjikqjeoa4Q8yj0Jmw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-bus-redis",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.5",
+      "integrity": "sha512-DXeV5l7AcCQOZ2j//H5ifBCWFwzFic3ZDi1dvhhI/L+t6YxCW/ykO0BP30KLSzMn3f6Bo4JammdG5eeREEJN4g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-capacitor",
+      "provider": null,
+      "state": "ready",
+      "version": "0.9.7",
+      "integrity": "sha512-FPTH7K+i4qF105tBpv1hV1Uaeo1kqD/tyoqHe1eluFWRtLfVH8lUl02svpjGrA1NOw5obgVryHeY+Khyni+K3g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-expo",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.8",
+      "integrity": "sha512-qRj+097s+VcWYW5tCAuC5Rq92phO5Ai/nIz0V/MORmpeW54dqhhm37ydDmnaPkGStBnfNer+NUQiPG2uVGy47g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-loro",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.7",
+      "integrity": "sha512-95ClW0xlh7P4s5wh9PvMi2cQwZQEXE7Lrk2AdtLu51DY9BUsuP4hX4iqXbYoV0NZFSEd2z1/bzzUqG5q4Tw8OA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-chat",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-oLNDE8skySFdjKLkx/X5u1VMvvzaL+e7XRvovCbZcrmu3scExamueo2wIh/h2ivjEw4dtOJiex2YBe53Zx77Gg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-comments",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.4",
+      "integrity": "sha512-zS2lnsD0RnYXc0RuObqdaRQ1z9MhZJ1Iic560Rk2dVn2nX7Hs0UaIAs0EdWbaianK5UzSZCmqqFheX33iqMPwg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-counters",
+      "provider": null,
+      "state": "ready",
+      "version": "0.2.3",
+      "integrity": "sha512-0J0Y4h6znRf0INuHGPxXBEkuVSU15dE/HEdnR7ozjiLliS7Au+AFKZxp2OCfURCKv9NEg6eL9Tcnuvlp1qkWUA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-digest",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-HXkg2+vMXB/ylcvcYbF3D65owSmn/UACoMruuP8BaWSdurdBQ72EG/RrROOLnwenWAT1XWmZZyQ3kdr54Kwvog=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-favorites",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.3",
+      "integrity": "sha512-ZljV3A6P1lduf5/Da61KB0qN5B0LXHue6yjKn3JIG8xO/PEuOQ1wPTvcwzZ2fEPZltH/XMN/2dfWfs/Bb8Uhmw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-mentions",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.3",
+      "integrity": "sha512-EvgriDiNbfBvFBwCQUZX+8hK+4zM+vFhCbhgBoj6s8IF6AsLjbBzUJ0swPmK4qA+1wzDQYaScDqwGMI2oOvhVg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-notifications",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.3",
+      "integrity": "sha512-nFVDgoBk5F7ozYLo+42/YLv9tXNpqmcS1gVIMP+dy8K+7FBvvBY2V0a1DbDRnvoj0q+L/xN//Rps1OhM/fiO0Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-presence",
+      "provider": null,
+      "state": "ready",
+      "version": "0.6.3",
+      "integrity": "sha512-GPLeiYUC7H33TOd8TZo9W/Sgu5uw3isqWqp5ARwdnZ/AjWFVSY9olw6z+88CUWaT6M7fMbaHQ/7ucZsTsFRbmg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-triage",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.1",
+      "integrity": "sha512-rr6AN7UK5ksqITws4W1bftzu+qAoveWqq/Iw+vLcCOaSTzJt4OWs33xDKSfNRtFOaCO50dNwEHISOpln6AA8Fw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pack-utils",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.7",
+      "integrity": "sha512-fzlC2BQXhN7dYdbtsAXik4Qp0sW0BUmfFIeUcSvSaT9Ei9wrsvAFj9zAf2+TmVIlXYOonhop1bjDY8cTyuNLrw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-pubsub",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-/ev44n7kqQqvE3w8piUTWR56Uyyu1Imiv1Fud9lq5KWz87nfj5UnfuMCzfLL95OnuvSgfsCEdWIG/qBXJuOEzA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/sync-yjs",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.3",
+      "integrity": "sha512-tAMSyImYB06AIXASBu7aFqGrdZ6+u36K0m9hpHmt7kJSeesqs3hvEQTLYB2QHN1DlCkAHn4RXn9RNlAVKV1nfg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/telemetry",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.1",
+      "integrity": "sha512-KIQ2B+YokCp1cB3hDl627IOJsQHa+5NJuQh2YJ09MSebt6t+UKSW22agmTyCq2QrNOJLfYwnvFnCKpVEg8KCXg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/theme",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.2",
+      "integrity": "sha512-7b744Jcnksdy/ctuC+NbBqp1v6w3FzOujDfE/B71RX/qFRSi13sG4wacWEBhTtTueGsUfq1VOf97FFkeKcYcJg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/tour",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0-beta.11",
+      "integrity": "sha512-M1QwMxt91UNx9sUrC55uIt958VWTM8zdl4xvqA03U+juZiDAv5eseCwOqf7rI1CHyXjoWA/bNlWZ99rgdb+XQA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.22-beta.690",
+      "integrity": "sha512-hwmsm6a/qrOpNvgwUNxQueIBdVC3jUg9cTPo/6nSwrUi/hDcRK+enlH0oTkToUMNLf6bDPGSzWHY9eFghpujPg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-assemblyai",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.19-beta.128",
+      "integrity": "sha512-yHCSWbIiELtP84JpW0SqpzWtYy+mmxBefmCH4aMCpAwrIFETn0lkBgfXtjy+1p+DV71hs4CJNALJ898iUDDC6g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-azure",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.8",
+      "integrity": "sha512-l0+QItp1TzO/uX1nUte+bMyitSLzBjRd15vcIq8ip08RHSPoAN8G/6YN5Hs/fjZ2Op/1lPQTUIPKfYeGbNjxgw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-cartesia",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-CrCZ44dhTO4LXiO/DZju0z3eDf7gmD+t8gPrvvcRd/kregjNXT1hVtf24pBOncwb/7uMAMXKJFJoJebwNZVBQg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-deepgram",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.20-beta.108",
+      "integrity": "sha512-0E/dw6ncAF1Dxx1CRP3pHMsQWehnci39heqnEbUWkNBnDJuHSABsmGZNBmHPKouY3mTAFE1OJnSMFcv1R3l18w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-elevenlabs",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.27",
+      "integrity": "sha512-lHnl9LciOAWdlo6UcwqrVktDqfFTodnO/MVuoUTSD4Bpi+a3e10eJSuUiWfu6kehsTjNrYzti/NhGPAEq2Smsw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-gemini",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.45",
+      "integrity": "sha512-+g/Ceena1//dVUnGPwA/5XoJxzdGt9LTRzkyDoJHhyRx/L+Fd1y8MkyG9jc8ERbeTcpGF/XeR5z5EOVKwB+w8Q=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-gladia",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.6",
+      "integrity": "sha512-tieVrKNp8lcKl0bX8mW61eAwQC4Y5z5mJGy6zdcoiavVkWJee3juCGxX4MpTnzG2VLNWc8zQ59R6IFqiOidRWw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-google-speech",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-O9QQYqdHGGG9tZ2dOYSz50cv8zu12le6APjx+Z2pbIvygviY870kkK6QZCHlHNRMYg3IscRX5JqcNn8XLQ3HuQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-lmnt",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-i1yWHNV0wry1kodqcXWZqZenwvRHr6fAMXErLmjCug4WwFUD14yS9xKLUzScqgwU1HoEgm/C2vpiNNabYKST3A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-neets",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-ga9zWW3D/sji93G4wMSDo7sMTplksJaX4ATzmm6Px2X3flhnKt0NfcGzqTzuIKAgB/ONaS0GsKGZjha4Un3tHQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-openai",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.7-beta.47",
+      "integrity": "sha512-FE7gO0VCUmf/mtqj8DVrePL+TkvmBedQ70GdgJZcrevZYPWCAEEr94uGHbdB6sIVeeNSU8tNjD2bQ/UwCPkh5A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-openai-whisper",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-t19A2zbpfRFc/Xqw8g23w6ckJgnfY36JsTJhgyEX1NDs0equFXpWWVjaZKPYEMHxGTcHaPhRu1FlVVFGlOIg/A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-playht",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.8",
+      "integrity": "sha512-FpVC7VrfTWbD2220OoPXPdTMHe2Ki72Z2lZXOEtKt3uaebpYJpkXjmT8QWR41Klylc7be9aBdRtEPb9azO1b3A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-rime",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.8",
+      "integrity": "sha512-4yHFp6IPvGbAZWJo5uus3fkZCTgjk/fNBcNGlBjOXuWz3qUR/y2h2SAXLwsmxMMvL9DTvJeFqTTo8iJ8uIVuNA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-smallest",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.8",
+      "integrity": "sha512-tJNc3fy1S4uqX4LtpgzTIPMpT6v6GPUov3XJ7J1sIY/xQtHOn1+GEh/cwxdGD/g5uOCuGVZ6+NlGDk8TxfaUZw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-soniox",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-jI+1Px/oAa/6ceYNQc+tkuKpXLNGZlGixnSjF/lWKUbDJg160zG/iRQXAf5jK5XS6LhwNn6wtJK7BltJYU04Uw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-speechmatics",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.1-beta.7",
+      "integrity": "sha512-PVNYaWKLueJDOwIJ/apiAmsH5JLsQ5oKNUTv60BzBvo7jBensfy3Zm3Oi1Skbi9BArvppPosgu2BZgNwae9i9g=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/voice-tester",
+      "provider": null,
+      "state": "ready",
+      "version": "0.0.4-beta.8",
+      "integrity": "sha512-i9nKeiz4TUcmlJ9lSyIf78v3x41HB+L6AKgEa11yIdyHB8er8TpAwSZ5mt6SgrelH5jKpFfLeKqn88l0EDStaA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vue-check",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.1",
+      "integrity": "sha512-mP3CSP4iZlalfJr4zgkcXfmIl/8+vVA2MwO9zdCfUQSNFzxTzspL4faPdWYDL4Zg7FNPF0PG5IvkL0LdzfRM/w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vue-composables",
+      "provider": null,
+      "state": "ready",
+      "version": "0.4.2",
+      "integrity": "sha512-MH9SM4Jnu2Dw0jEFtjpviyzX7tirHtaJ/b5K0NLEAq+xF3iNN+yv2hJxj8JLBd/E4S8Gid2YMHvXKIdMTmy/kA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities",
+      "provider": null,
+      "state": "ready",
+      "version": "0.17.7",
+      "integrity": "sha512-iBHTevbzJ8aLpusQKE7XryQ5O+/Wa4dNu3cZ7gJb6fkhYrE4V8kveo/IA22D1yuA6knlYxVlKIn6rtY73/hcwA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-epss",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.11",
+      "integrity": "sha512-cfqfG+d3sJblTQPEhBA+6z7gs8+K9tXTT/N0FlTfVmcs+ECAtEfFZo1afNWt7Bx+muPwpuVwp9QhU2elfJajfw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-kev",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.11",
+      "integrity": "sha512-fjrtwoKhpK2v2vt32v5IxHPTQtedsfDxd8vJKGFZ/oVomV8BXlb95VE6JmioYYjUpHvVbnPvpQcaiv3leMif+w=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-osv",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.14",
+      "integrity": "sha512-bLtS7FmGXnHwHJqt1oLhfbZJ8X0lsZuHaUH+bSoBmna0qE/UMn/URGgh0lhBMqvffYcGUZiM2QCruF4nAdlmYg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-postgres",
+      "provider": null,
+      "state": "ready",
+      "version": "0.10.0",
+      "integrity": "sha512-ITKjvyk3oF6ndm1LDbj2hNpgQJBZZDW0u3TjL5Mme+UA+jH/Q45A8y67cWyQWIDvJh22X8cJU7pvCgzk9w/Mcw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-report",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.7",
+      "integrity": "sha512-rL77ojVbGFcq21Q431L+Xy5Cru+2Lrzwlsbn56cn93iT1V6Oy0SJn0GRz31Vqdmmem3RlRscly+kocm169TyLQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-ubuntu",
+      "provider": null,
+      "state": "ready",
+      "version": "0.1.10",
+      "integrity": "sha512-hQyvF4Wmzd4TcsVRsYC7EXuGC26YFZQ1Hp8Svht41lYXAUjOHQitEQovWeaf3ngbfnUtbyC7e+FCp8uWWzLpxg=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-witness",
+      "provider": null,
+      "state": "ready",
+      "version": "0.7.15",
+      "integrity": "sha512-hDtnviCuhW+C6NLrBrhZr10QJ/ZBbl+/8bD1tE1pwOHjEZEQkAUonOnNGykq/Jfc+K7T2jmnVEmC4RzCQ9rWrQ=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/vulnerabilities-worker",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.0",
+      "integrity": "sha512-RhK2i1Msu7l9T9ZlEHZgBmznyWFAkHDhZNkoKc+Cu6U8patmRLq1WS2LHsmbNUvYy3MG1CIdHJzidmRvIt1PEA=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/wallet",
+      "provider": null,
+      "state": "ready",
+      "version": "0.11.0",
+      "integrity": "sha512-NcnD6x17DIm7xPEnAvW8Ti9catcOj6K8CNP/TJ+e2VlylkRqJf1mssZ4UfIZU+bV2or+Fs12exqQ0yeAemiO+A=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/wallet-stripe",
+      "provider": null,
+      "state": "ready",
+      "version": "0.5.0",
+      "integrity": "sha512-oo9iUQxo6aboYnLQJfAOGHs6/ai0mgtLaWVrQWZb5JRCMghOciRdkdXBTWZpIta842w9w5v1upA3hJysRYl1Iw=="
+    },
+    {
+      "contract": 2,
+      "name": "@absolutejs/webmcp",
+      "provider": null,
+      "state": "ready",
+      "version": "0.3.2",
+      "integrity": "sha512-tKzFs37X5xcHNFyjXw5wfxjoJ5QViw+LlYeYWb8aBzqbEgmRq6lL6+hxkAK2rNWDAmX5AsXnh8BTYCrjvdv0ag=="
+    }
+  ],
+  "ready": 262,
+  "total": 262
+}
