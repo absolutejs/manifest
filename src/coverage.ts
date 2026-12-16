@@ -21,7 +21,7 @@ const target = (value: unknown) => {
     Reflect.get(value, "default")
   );
 };
-const inspect = async (directory: string, pkg: Metadata) => {
+export const checkManifestFiles = async (directory: string, pkg: Metadata) => {
   const contract = pkg.absolutejs?.manifestContract;
   if (contract === undefined) return { state: "missing" };
   if (contract !== 1 && contract !== 2) return { state: "unsupported" };
@@ -75,7 +75,7 @@ export const coverage = async (args: string[]) => {
     );
     if (pkg.private || !pkg.name?.startsWith("@absolutejs/")) continue;
     // eslint-disable-next-line no-await-in-loop
-    const { state, manifest } = await inspect(dir, pkg);
+    const { state, manifest } = await checkManifestFiles(dir, pkg);
     packages.push({
       contract: pkg.absolutejs?.manifestContract ?? null,
       name: pkg.name,

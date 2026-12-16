@@ -6,6 +6,16 @@
 			"changes": [
 				{
 					"kind": "added",
+					"summary": "Expose a Doctor provider that validates local package manifest exports without running the module."
+				}
+			],
+			"date": "2026-12-16",
+			"version": "0.10.2"
+		},
+		{
+			"changes": [
+				{
+					"kind": "added",
 					"summary": "Expose a contract 2 package manifest for discovery by developers, agent catalogs and Doctor."
 				}
 			],

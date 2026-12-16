@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/manifest",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "The AbsoluteJS package manifest contract. Every @absolutejs/* package exports a typed manifest (settings schema, env requirements, adapter slots, wiring recipes, AI tools) from its ./manifest subpath; this package is the contract those manifests are written against, plus bridges that turn any manifest into an AI tool map or a remote MCP tool registry.",
   "repository": {
     "type": "git",
@@ -27,7 +27,12 @@
       "import": "./manifest.mjs",
       "default": "./manifest.mjs"
     },
-    "./manifest.json": "./manifest.json"
+    "./manifest.json": "./manifest.json",
+    "./diagnostics": {
+      "types": "./dist/diagnostics.d.ts",
+      "import": "./dist/diagnostics.js",
+      "default": "./dist/diagnostics.js"
+    }
   },
   "bin": {
     "absolute-manifest": "dist/cli.js"
@@ -47,7 +52,7 @@
     "manifest.d.mts"
   ],
   "scripts": {
-    "build": "rm -rf dist && bun build src/index.ts src/cli.ts --outdir dist --root src --sourcemap --target=bun --external typebox --external 'typebox/*' && tsc --project tsconfig.build.json",
+    "build": "rm -rf dist && bun build src/index.ts src/diagnostics.ts src/cli.ts --outdir dist --root src --sourcemap --target=bun --external typebox --external 'typebox/*' && tsc --project tsconfig.build.json",
     "test": "bun test tests/",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write \"./**/*.{ts,json,md}\"",
@@ -88,6 +93,7 @@
     "typescript-eslint": "^8.63.0"
   },
   "absolutejs": {
-    "manifestContract": 2
+    "manifestContract": 2,
+    "doctorContract": 1
   }
 }

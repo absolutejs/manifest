@@ -259,3 +259,7 @@ Use `absolute-manifest coverage --agents . ../doctor` to render the verified
 metadata as an agent catalog. Catalog entries do not grant tool permissions.
 The check verifies module file presence, JSON schema and identity. Test the
 module import and its exports separately in a trusted consumer.
+
+## Package diagnostics
+
+Run `absolute doctor --manifest` in a package to validate its built manifest exports, schema, contract and identity. This uses the coverage checker without loading the exported module.
