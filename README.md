@@ -263,3 +263,9 @@ module import and its exports separately in a trusted consumer.
 ## Package diagnostics
 
 Run `absolute doctor --manifest` in a package to validate its built manifest exports, schema, contract and identity. This uses the coverage checker without loading the exported module.
+
+## Health
+
+`@absolutejs/manifest` has no health checks, and needs none: it is a typed
+contract checked at build and publish time (`absolute-manifest emit` and
+`verify-package`), where every problem fails the build.
